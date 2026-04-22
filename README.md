@@ -1,4 +1,4 @@
-# VaultSentry 🔑
+# VaultSentry
 
 > **A security tool that scans your code and finds accidentally exposed passwords, API keys, and secrets — before hackers do.**
 
@@ -17,12 +17,12 @@ This happens every single day. It has caused some of the biggest company data br
 **VaultSentry scans your code automatically and warns you before it is too late.**
 
 It finds:
-- 🔑 API keys accidentally left in code files
-- 🔒 Passwords hardcoded into configuration files
-- 🗄️ Database connection strings with usernames and passwords
-- 📜 Private encryption keys committed to repositories
-- 🕰️ Secrets that were deleted from code but still exist in git history
-- 🎲 Any suspicious random-looking string that statistically looks like a secret
+-  API keys accidentally left in code files
+-  Passwords hardcoded into configuration files
+-  Database connection strings with usernames and passwords
+-  Private encryption keys committed to repositories
+-  Secrets that were deleted from code but still exist in git history
+-  Any suspicious random-looking string that statistically looks like a secret
 
 ---
 
