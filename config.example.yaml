@@ -1,0 +1,15 @@
+# VaultSentry Configuration
+
+# Entropy threshold — raise to reduce false positives (default: 4.0)
+entropy_threshold: 4.0
+
+# Max git commits to scan in history (default: 500)
+max_git_commits: 500
+
+# File extensions to scan (leave empty for defaults)
+scan_extensions: []
+
+# Allowlist — suppress specific findings
+allowlist:
+  - file: "tests/fixtures/"
+    reason: "Test fixtures"
